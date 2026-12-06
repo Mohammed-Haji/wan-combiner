@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# PyInstaller build output (upload the .exe to Releases, not to the repo)
+build/
+dist/
+*.spec
+
+# Combined-browser profile and local settings
+*profile*/
+*.log
+settings*.json
+
+# Windows / editors
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
